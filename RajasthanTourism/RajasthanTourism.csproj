@@ -102,7 +102,6 @@
     <Content Include="Scripts\jquery-1.4.1.min.js" />
     <Content Include="SuccessPage.aspx" />
     <Content Include="UdaipurExploration.aspx" />
-    <Content Include="Web.config" />
     <Content Include="Web.config">
       <SubType>Designer</SubType>
     </Content>
