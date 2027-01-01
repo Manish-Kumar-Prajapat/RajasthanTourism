@@ -1,0 +1,181 @@
+﻿/* Purane style ko clear karne ke liye setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F5F5F5; /* Aapke figma canvas ka color */
+}
+
+/* Full View Hero Section jahan background video chalegi */
+.hero-video-container {
+    position: relative;
+    height: 85vh;
+    background-color: #000; /* Video load hone tak black background dikhega */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Background video ko fit karne ke liye code */
+.bg-video-file {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Video ke upar halka kaala rang dalne ke liye overlay */
+.hero-video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* Video ke upar text saaf dikhega */
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text-content {
+    color: #ffffff;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.welcome-tag {
+    font-size: 20px;
+    color: #FFBF00; /* Royal Golden Color */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero-text-content h1 {
+    font-size: 50px;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+/* Home Page Search Box */
+.search-bar-home {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar-home input {
+    width: 60%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px 0 0 30px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-bar-home button {
+    padding: 15px 30px;
+    border: none;
+    background-color: #800020; /* Royal Burgundy */
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar-home button:hover {
+    background-color: #a01030;
+}
+
+/* Category Sections */
+.explore-categories {
+    padding: 80px 8%;
+    background-color: #F5F5F5;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    color: #333;
+}
+
+.section-header p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Category Grid & Cards */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.cat-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.cat-image {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Yahan humne local image path hata kar live online links daal diye hain */
+.fort-bg { 
+    background-image: url('https://unsplash.com'); 
+}
+.palace-bg { 
+    background-image: url('https://unsplash.com'); 
+}
+.wildlife-bg { 
+    background-image: url('https://unsplash.com'); 
+}
+.lake-bg { 
+    background-image: url('https://unsplash.com'); 
+}
+
+.cat-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.cat-info h3 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.cat-info p {
+    color: #777;
+    font-size: 14px;
+}
